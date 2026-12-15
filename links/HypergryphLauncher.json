@@ -1,10 +1,10 @@
 {
   "action": 1,
   "description": "",
-  "md5": "f2d8f609595dfa396aa65154490c1a7b",
-  "package_size": "121455252",
+  "md5": "144d97b69cd1fc0f273c6665ee9bb72f",
+  "package_size": "121454592",
   "request_version": "",
-  "total_size": "386916401",
-  "version": "1.7.3",
-  "zip_package_url": "https://launcher-sign.hycdn.cn/abYeZZ16BPluCFyT/launcher/1/1/official/1.7.3_QOJCWQU4G69cmSGw/DPPRYaNl/HypergryphLauncher_v1.7.3.1711_1_1_official.zip?auth_key=1797233786-3639057021934fc4a2d0b94980f35b6a-0-02c5b4b502308ec20c479f3b8fe64be5"
+  "total_size": "386916293",
+  "version": "1.7.4",
+  "zip_package_url": "https://launcher-sign.hycdn.cn/abYeZZ16BPluCFyT/launcher/1/1/official/1.7.4_1Ybv5kb4Hxi4Ovdp/M6m1bdbU/HypergryphLauncher_v1.7.4.1711_1_1_official.zip?auth_key=1797310193-97a2c7a0ec924fefa2ea73fcda05e32d-0-8a418ce9f6612511d5feea9044b04a19"
 }
